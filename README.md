@@ -2,7 +2,7 @@
 
 Optimise images, PDFs and videos from the Mac menu bar. Free, private, and nothing is uploaded.
 
-<img src="mac-image-compressor.jpg" width="600" alt="Dropin, an image, PDF and video compressor, open from the menu bar of a Mac">
+<img src="mac-image-compressor.jpg" alt="Dropin, an image, PDF and video compressor, open from the menu bar of a Mac">
 
 - **Image compressor:** JPEG, PNG, GIF, SVG
 - **PDF compressor**
