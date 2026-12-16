@@ -4,7 +4,7 @@ cask "dropin" do
 
   url "https://github.com/alvarodoze/dropin/releases/download/v#{version}/Dropin-#{version}.zip"
   name "Dropin"
-  desc "Optimises images, PDFs and videos from the menu bar"
+  desc "Optimise images, PDFs and videos from the menu bar"
   homepage "https://github.com/alvarodoze/dropin"
 
   auto_updates true

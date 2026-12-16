@@ -1,6 +1,6 @@
 # Dropin
 
-Make images, PDFs and videos smaller from the Mac menu bar. Drop files on the flower, or right-click them in Finder and choose **Optimise with Dropin**.
+Optimise images, PDFs and videos from the Mac menu bar. Drop files on the flower, or right-click them in Finder and choose **Optimise with Dropin**.
 
 Works with PNG, JPEG, GIF, SVG, PDF, MP4, MOV, M4V, MKV, WebM, AVI and MPEG. Everything happens on your Mac; your files are never uploaded.
 
