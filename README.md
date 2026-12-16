@@ -13,8 +13,8 @@ For Macs with Apple silicon and macOS 14 or later.
 ## Install
 
 ```bash
-brew tap alvarodoze/dropin https://github.com/alvarodoze/dropin
-brew trust --cask alvarodoze/dropin/dropin
+brew tap alvarodoze/dropin https://github.com/alvarodoze/dropin &&
+brew trust --cask alvarodoze/dropin/dropin &&
 brew install --cask alvarodoze/dropin/dropin
 ```
 
