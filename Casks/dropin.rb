@@ -1,6 +1,6 @@
 cask "dropin" do
-  version "0.2.0"
-  sha256 "87a6039ece9ecce2d088020653fd4fbb882dd2fa9c080433c23fdf6e6d0a27e3"
+  version "0.2.1"
+  sha256 "cd1070a71a4e91c530945789f5e0fa534ff7e930558f5630b72228d26dffe50d"
 
   url "https://github.com/alvarodoze/dropin/releases/download/v#{version}/Dropin-#{version}.zip"
   name "Dropin"
