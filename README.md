@@ -2,7 +2,7 @@
 
 Optimise images, PDFs and videos from the Mac menu bar.
 
-**Free, private and local.** Everything happens on your Mac, and your files are never uploaded.
+**Free, private and local.** Your images, PDFs and videos stay on your Mac and are never uploaded to the internet.
 
 <img src="dropin-mac-image-compressor.jpg" alt="Dropin, an image, PDF and video compressor, open from the menu bar of a Mac">
 
