@@ -12,17 +12,21 @@ For Macs with Apple silicon and macOS 14 or later.
 
 ## Install
 
+### [Download Dropin for Mac](https://github.com/alvarodoze/dropin/releases/download/v0.1.1/Dropin-0.1.1.zip)
+
+Open the download and move Dropin to Applications.
+
+**The first time you open it,** macOS says it can't check Dropin, because it isn't registered with Apple. Go to **System Settings → Privacy & Security**, scroll down and choose **Open Anyway**. You only need to do this once.
+
+If the Finder menu item doesn't show, switch Dropin on in **System Settings → General → Login Items & Extensions**.
+
+### With Homebrew
+
 ```bash
 brew tap alvarodoze/dropin https://github.com/alvarodoze/dropin &&
 brew trust --cask alvarodoze/dropin/dropin &&
 brew install --cask alvarodoze/dropin/dropin
 ```
-
-Or download the latest `Dropin-….zip` from [Releases](https://github.com/alvarodoze/dropin/releases/latest), open it, and move Dropin to Applications.
-
-**The first time you open it,** macOS says it can't check Dropin, because it isn't registered with Apple. Go to **System Settings → Privacy & Security**, scroll down and choose **Open Anyway**. You only need to do this once.
-
-If the Finder menu item doesn't show, switch Dropin on in **System Settings → General → Login Items & Extensions**.
 
 ## Licences
 
