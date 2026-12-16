@@ -2,10 +2,10 @@ cask "dropin" do
   version "0.1"
   sha256 "73af318667a590dea39d593499f3893ecf461d402a6a8c895d8ca5d0c6200003"
 
-  url "https://github.com/alvarodoze/homebrew-dropin/releases/download/v#{version}/Dropin-#{version}.zip"
+  url "https://github.com/alvarodoze/dropin/releases/download/v#{version}/Dropin-#{version}.zip"
   name "Dropin"
   desc "Optimises images, PDFs and videos from the menu bar"
-  homepage "https://github.com/alvarodoze/homebrew-dropin"
+  homepage "https://github.com/alvarodoze/dropin"
 
   auto_updates true
   depends_on arch: :arm64
