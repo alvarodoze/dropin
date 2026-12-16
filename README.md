@@ -1,10 +1,12 @@
 # Dropin: image, PDF and video compressor for Mac
 
-Optimise images, PDFs and videos from the Mac menu bar. Free, private, and nothing is uploaded.
+Optimise images, PDFs and videos from the Mac menu bar.
+
+**Free, private and local.** Everything happens on your Mac, and your files are never uploaded.
 
 <img src="dropin-mac-image-compressor.jpg" alt="Dropin, an image, PDF and video compressor, open from the menu bar of a Mac">
 
-- **Image compressor:** JPEG, PNG, GIF, SVG
+- **Image compressor:** JPEG, PNG, HEIC, TIFF, GIF, SVG
 - **PDF compressor**
 - **Video compressor:** MP4, MOV, M4V, MKV, WebM, AVI, MPEG
 
@@ -12,9 +14,9 @@ For Macs with Apple silicon and macOS 14 or later.
 
 ## Install
 
-### [Download Dropin for Mac](https://github.com/alvarodoze/dropin/releases/download/v0.1.1/Dropin-0.1.1.zip)
+### [Download Dropin for Mac](https://github.com/alvarodoze/dropin/releases/download/v0.2.0/Dropin-0.2.0.dmg)
 
-Open the download and move Dropin to Applications.
+Open the download and drag Dropin to Applications.
 
 **The first time you open it,** macOS says it can't check Dropin, because it isn't registered with Apple. Go to **System Settings → Privacy & Security**, scroll down and choose **Open Anyway**. You only need to do this once.
 
