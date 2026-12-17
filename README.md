@@ -14,7 +14,7 @@ For Macs with Apple silicon and macOS 14 or later.
 
 ## Install
 
-### [Download Dropin for Mac](https://github.com/alvarodoze/dropin/releases/download/v0.2.1/Dropin-0.2.1.dmg)
+### [Download Dropin for Mac](https://github.com/alvarodoze/dropin/releases/download/v0.2.2/Dropin-0.2.2.dmg)
 
 Open the download and drag Dropin to Applications.
 
